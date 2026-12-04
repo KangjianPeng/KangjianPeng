@@ -73,9 +73,9 @@
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C153%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C157%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C258%20hrs%2034%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C271%20hrs%2049%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -83,41 +83,41 @@
 
 ```text
 💬 Programming Languages: 
-Other                    17 hrs 30 mins      ████████████░░░░░░░░░░░░░   49.33 % 
-C++                      7 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   20.90 % 
-Markdown                 4 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-Python                   2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
-YAML                     1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
+Other                    14 hrs 10 mins      ██████████░░░░░░░░░░░░░░░   41.31 % 
+C++                      9 hrs 21 mins       ███████░░░░░░░░░░░░░░░░░░   27.30 % 
+Markdown                 3 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
+Python                   2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
+YAML                     1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
 
 🔥 Editors: 
-Codex Vscode             30 hrs 59 mins      ██████████████████████░░░   87.32 % 
-VS Code                  4 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
+Codex Vscode             27 hrs 40 mins      ████████████████████░░░░░   80.71 % 
+VS Code                  6 hrs 36 mins       █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
 
 💻 Operating System: 
-Linux                    34 hrs 51 mins      █████████████████████████   98.18 % 
-Windows                  38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+Linux                    34 hrs 4 mins       █████████████████████████   99.38 % 
+Windows                  12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 hrs 22 mins (99.64%)
+⏱ AI Coding Time: 33 hrs 31 mins (97.77%)
 
-✍️ 125 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 0 lines written by AI, 4 lines written by hand (0.0% AI-written)
 
-🔤 103,129,439 Input Tokens, 2,974,999 Output Tokens
+🔤 94,130,479 Input Tokens, 3,029,631 Output Tokens
 
-💵 $775.32 Estimated AI Cost This Week
+💵 $275.39 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 93 AI Prompts
+🧠 25 AI Sessions, 108 AI Prompts
 
-GPT                      129 lines           █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 286 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📄 Detailed Prompter — average 1,006 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -133,7 +133,7 @@ Dockerfile               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026 15:04:25 UTC
+ Last Updated on 04/12/2026 00:25:43 UTC
 <!--END_SECTION:waka-->
 
 </details>
