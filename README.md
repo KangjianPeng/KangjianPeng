@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 I’m currently working on **esp32s3_luatos, Neural-Uav, OpenPnP_LoosePartFeeder_Script**
+- 🔭 I’m currently working on **esp32s3_luatos, OpenPnP_LoosePartFeeder_Script, homework**
 - 🌱 I’m currently learning deeper into **Deep Leaning, SLAM, Path Planning, Drone Swarm**
 - 💬 Ask me about **C, C++, Rust, Embedded Linux, SLAM**
 - 📫 How to reach me: **pkjinfinity@outlook.com**
