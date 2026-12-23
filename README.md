@@ -73,9 +73,9 @@
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C182%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C192%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C351%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C363%20hrs%2043%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -83,46 +83,46 @@
 
 ```text
 💬 Programming Languages: 
-Other                    16 hrs 6 mins       ██████████████░░░░░░░░░░░   55.22 % 
-Rust                     6 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   21.25 % 
-Java                     2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
-Text                     59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 % 
-C++                      46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+Other                    8 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   31.25 % 
+Rust                     7 hrs 42 mins       ███████░░░░░░░░░░░░░░░░░░   27.51 % 
+Python                   3 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
+Java                     2 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+TOML                     2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
 
 🔥 Editors: 
-Codex Vscode             17 hrs 44 mins      ███████████████░░░░░░░░░░   60.76 % 
-VS Code                  8 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   28.35 % 
-Antigravity Desktop      3 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
-Antigravity IDE          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Codex Vscode             17 hrs 36 mins      ████████████████░░░░░░░░░   62.78 % 
+VS Code                  7 hrs 24 mins       ███████░░░░░░░░░░░░░░░░░░   26.42 % 
+Antigravity Desktop      2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
+Antigravity              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 💻 Operating System: 
-Linux                    24 hrs 26 mins      █████████████████████░░░░   83.76 % 
-Windows                  4 hrs 44 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
+Linux                    20 hrs 34 mins      ██████████████████░░░░░░░   73.40 % 
+Windows                  7 hrs 27 mins       ███████░░░░░░░░░░░░░░░░░░   26.60 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 44 mins (98.48%)
+⏱ AI Coding Time: 26 hrs 47 mins (95.58%)
 
-✍️ 1,210 lines written by AI, 24 lines written by hand (98.06% AI-written)
+✍️ 3,712 lines written by AI, 334 lines written by hand (91.74% AI-written)
 
-🔤 58,541,782 Input Tokens, 2,164,934 Output Tokens
+🔤 40,092,232 Input Tokens, 1,987,593 Output Tokens
 
-💵 $215.58 Estimated AI Cost This Week
+💵 $169.86 Estimated AI Cost This Week
 
-🧠 27 AI Sessions, 112 AI Prompts
+🧠 24 AI Sessions, 165 AI Prompts
 
-GPT                      1,384 lines         █████████████████████████   100.00 % 
+GPT                      3,931 lines         █████████████████████████   100.00 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.06% of written lines came from AI
-📝 Concise Prompter — average 415 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 1.7% of changed lines were hand-edited
+🤖 AI-Driven — 91.74% of written lines came from AI
+📝 Concise Prompter — average 41 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 25.8% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -138,7 +138,7 @@ Dockerfile               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 04:44:28 UTC
+ Last Updated on 23/12/2026 05:22:43 UTC
 <!--END_SECTION:waka-->
 
 </details>
