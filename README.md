@@ -73,55 +73,56 @@
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C203%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C204%20hrs%2049%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C377%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C380%20hrs%2034%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    8 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   28.10 % 
-Rust                     8 hrs 11 mins       ███████░░░░░░░░░░░░░░░░░░   27.36 % 
-Python                   4 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.20 % 
-TOML                     2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.37 % 
-C++                      1 hr 51 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
+Rust                     9 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   27.69 % 
+Other                    8 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   25.87 % 
+Python                   4 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
+TOML                     2 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
+C++                      1 hr 53 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
 
 🔥 Editors: 
-Codex Vscode             19 hrs 28 mins      ████████████████░░░░░░░░░   65.02 % 
-VS Code                  8 hrs 39 mins       ███████░░░░░░░░░░░░░░░░░░   28.90 % 
-Antigravity              1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.58 % 
-Antigravity Desktop      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
+Codex Vscode             19 hrs 17 mins      ███████████████░░░░░░░░░░   58.74 % 
+VS Code                  10 hrs 42 mins      ████████░░░░░░░░░░░░░░░░░   32.62 % 
+Antigravity              2 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
+Antigravity Desktop      21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+Trae                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 
 💻 Operating System: 
-Linux                    27 hrs 10 mins      ███████████████████████░░   90.74 % 
-Windows                  2 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
+Linux                    28 hrs 47 mins      ██████████████████████░░░   87.66 % 
+Windows                  4 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 35 mins (95.45%)
+⏱ AI Coding Time: 31 hrs 26 mins (95.76%)
 
-✍️ 4,035 lines written by AI, 316 lines written by hand (92.74% AI-written)
+✍️ 4,035 lines written by AI, 317 lines written by hand (92.72% AI-written)
 
-🔤 80,871,061 Input Tokens, 2,612,684 Output Tokens
+🔤 80,471,014 Input Tokens, 2,638,705 Output Tokens
 
-💵 $272.33 Estimated AI Cost This Week
+💵 $272.86 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 244 AI Prompts
+🧠 34 AI Sessions, 273 AI Prompts
 
 GPT                      4,156 lines         █████████████████████████   100.00 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.74% of written lines came from AI
-📝 Concise Prompter — average 117 characters per prompt
+🤖 AI-Driven — 92.72% of written lines came from AI
+📝 Concise Prompter — average 107 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 24.5% of changed lines were hand-edited
+🚀 High AI Trust — 24.55% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -137,7 +138,7 @@ Dockerfile               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 05:11:30 UTC
+ Last Updated on 27/12/2026 04:56:28 UTC
 <!--END_SECTION:waka-->
 
 </details>
