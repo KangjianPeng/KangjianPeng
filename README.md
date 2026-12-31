@@ -73,9 +73,9 @@
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C206%20hrs%2013%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C207%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C388%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C394%20hrs%2042%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -83,46 +83,45 @@
 
 ```text
 💬 Programming Languages: 
-Other                    13 hrs 34 mins      ███████████░░░░░░░░░░░░░░   43.42 % 
-Rust                     6 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   19.33 % 
-Python                   3 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-C                        2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
-C++                      1 hr 53 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
+Other                    13 hrs 55 mins      ██████████████░░░░░░░░░░░   54.57 % 
+Rust                     2 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
+C++                      2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
+C                        1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
+Python                   1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
 
 🔥 Editors: 
-Codex Vscode             14 hrs 54 mins      ████████████░░░░░░░░░░░░░   47.69 % 
-VS Code                  13 hrs 15 mins      ███████████░░░░░░░░░░░░░░   42.39 % 
-Antigravity              2 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
-Antigravity Desktop      37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
-Trae                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+VS Code                  12 hrs 8 mins       ████████████░░░░░░░░░░░░░   47.62 % 
+Codex Vscode             10 hrs 51 mins      ███████████░░░░░░░░░░░░░░   42.56 % 
+Antigravity              1 hr 53 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
+Antigravity Desktop      30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+Trae                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
 
 💻 Operating System: 
-Linux                    27 hrs 48 mins      ██████████████████████░░░   88.96 % 
-Windows                  3 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.04 % 
+Linux                    23 hrs 45 mins      ███████████████████████░░   93.15 % 
+Windows                  1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 30 hrs 54 mins (98.87%)
+⏱ AI Coding Time: 25 hrs 27 mins (99.79%)
 
-✍️ 4,089 lines written by AI, 2 lines written by hand (99.95% AI-written)
+✍️ 4,175 lines written by AI, 1 lines written by hand (99.98% AI-written)
 
-🔤 78,124,771 Input Tokens, 2,586,011 Output Tokens
+🔤 77,291,654 Input Tokens, 2,102,199 Output Tokens
 
-💵 $241.26 Estimated AI Cost This Week
+💵 $223.21 Estimated AI Cost This Week
 
-🧠 38 AI Sessions, 288 AI Prompts
+🧠 33 AI Sessions, 246 AI Prompts
 
-GPT                      4,183 lines         █████████████████████████   100.00 % 
+GPT                      4,444 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.95% of written lines came from AI
-📝 Concise Prompter — average 118 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.1% of changed lines were hand-edited
+🤖 AI-Driven — 99.98% of written lines came from AI
+📝 Concise Prompter — average 200 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.02% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
@@ -138,7 +137,7 @@ Dockerfile               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 06:29:22 UTC
+ Last Updated on 31/12/2026 05:37:34 UTC
 <!--END_SECTION:waka-->
 
 </details>
