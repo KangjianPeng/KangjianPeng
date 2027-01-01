@@ -73,9 +73,9 @@
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C207%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C208%20hrs%2025%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C394%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C398%20hrs%2057%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -83,61 +83,61 @@
 
 ```text
 💬 Programming Languages: 
-Other                    13 hrs 55 mins      ██████████████░░░░░░░░░░░   54.57 % 
-Rust                     2 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
-C++                      2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
-C                        1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
-Python                   1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
+Other                    16 hrs 21 mins      ███████████████████░░░░░░   76.19 % 
+C                        1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.72 % 
+Markdown                 1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.98 % 
+C++                      43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.36 % 
+JavaScript               28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 8 mins       ████████████░░░░░░░░░░░░░   47.62 % 
-Codex Vscode             10 hrs 51 mins      ███████████░░░░░░░░░░░░░░   42.56 % 
-Antigravity              1 hr 53 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
-Antigravity Desktop      30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
-Trae                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+VS Code                  11 hrs 15 mins      █████████████░░░░░░░░░░░░   52.41 % 
+Codex Vscode             8 hrs 30 mins       ██████████░░░░░░░░░░░░░░░   39.60 % 
+Antigravity              1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Antigravity Desktop      30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+Trae                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
 
 💻 Operating System: 
-Linux                    23 hrs 45 mins      ███████████████████████░░   93.15 % 
-Windows                  1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
+Linux                    19 hrs 43 mins      ███████████████████████░░   91.86 % 
+Windows                  1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 hrs 27 mins (99.79%)
+⏱ AI Coding Time: 21 hrs 26 mins (99.83%)
 
-✍️ 4,175 lines written by AI, 1 lines written by hand (99.98% AI-written)
+✍️ 3,212 lines written by AI, 1 lines written by hand (99.97% AI-written)
 
-🔤 77,291,654 Input Tokens, 2,102,199 Output Tokens
+🔤 33,727,771 Input Tokens, 1,477,271 Output Tokens
 
-💵 $223.21 Estimated AI Cost This Week
+💵 $104.13 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 246 AI Prompts
+🧠 34 AI Sessions, 208 AI Prompts
 
-GPT                      4,444 lines         █████████████████████████   100.00 % 
+GPT                      3,414 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.98% of written lines came from AI
-📝 Concise Prompter — average 200 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.02% of changed lines were hand-edited
+🤖 AI-Driven — 99.97% of written lines came from AI
+📝 Concise Prompter — average 146 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C** 
 
 ```text
-C++                      9 repos             ██████░░░░░░░░░░░░░░░░░░░   22.50 % 
-Rust                     8 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-Python                   4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-CMake                    3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-Dockerfile               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
+C++                      9 repos             █████░░░░░░░░░░░░░░░░░░░░   21.95 % 
+Rust                     8 repos             █████░░░░░░░░░░░░░░░░░░░░   19.51 % 
+Python                   5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+CMake                    3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+Dockerfile               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
 ```
 
 
 
 
- Last Updated on 31/12/2026 05:37:34 UTC
+ Last Updated on 01/01/2027 05:56:50 UTC
 <!--END_SECTION:waka-->
 
 </details>
